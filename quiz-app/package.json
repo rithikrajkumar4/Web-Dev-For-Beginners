@@ -2,13 +2,13 @@
   "name": "quizzes",
   "version": "0.1.0",
   "private": true,
-  	"engines": {
-		"npm": ">=9.0.0",
-		"node": ">=18.0.0"
-	},
+  "engines": {
+    "npm": ">=9.0.0",
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
